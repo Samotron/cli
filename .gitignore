@@ -1,0 +1,79 @@
+# Zig build artifacts
+zig-out/
+zig-cache/
+.zig-cache/
+
+# Build directories
+build/
+Build/
+cmake-build-*/
+
+# Compiled binaries
+*.exe
+*.out
+*.app
+*.o
+*.obj
+*.so
+*.dylib
+*.dll
+*.a
+*.lib
+
+# Debug symbols
+*.dSYM/
+*.pdb
+
+# Core dumps
+core
+core.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-*
+.project
+.cproject
+.settings/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+install_manifest.txt
+
+# Valgrind output
+*.out
+massif.out.*
+callgrind.out.*
+vgcore.*
+
+# Test artifacts
+test_*.out
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+.*.swp
+
+# Coverage
+*.gcda
+*.gcno
+*.gcov
+
+# Package manager
+node_modules/
+.zcache/
+
+# Documentation build
+docs/_build/
